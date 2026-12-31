@@ -1,0 +1,37 @@
+:root{color-scheme:dark;--ink:#faf6ef;--muted:#b8b8b8;--amber:#ffae50;--line:#383737;background:#111112;color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{max-width:980px;margin:auto;padding:0 clamp(20px,5vw,56px);overflow-wrap:anywhere}
+a{color:var(--amber);text-underline-offset:4px}
+a:hover{color:white}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:4px}
+nav,footer,.brand,.hero{display:flex;align-items:center}
+nav,footer{justify-content:space-between;flex-wrap:wrap;gap:6px 18px;font-size:.88rem;padding:16px 0;border-bottom:1px solid var(--line)}
+nav a,footer a{display:inline-flex;align-items:center;min-height:44px}
+.brand{text-decoration:none;color:white;font-size:1.12rem;font-weight:750;letter-spacing:.02em}
+.brand span,.tag,summary::after{color:var(--amber)}
+.brand img{margin-right:11px;border-radius:23%}
+.hero{justify-content:space-between;gap:16px;flex-wrap:wrap;padding:clamp(34px,6vw,68px) 0 38px}
+.tag{font:600 .76rem/1.6 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}
+h1,h2,p{margin:0}
+h1{font-size:clamp(2rem,6.5vw,3.95rem);line-height:1.15;letter-spacing:-.045em;margin:10px 0}
+:lang(ja) h1{letter-spacing:0}
+h2{font-size:1.32rem;line-height:1.4;margin-bottom:14px}
+p{color:var(--muted)}
+strong{color:var(--ink);font-weight:600}
+.cta{display:inline-block;font-weight:700;text-decoration:none;color:#17120d;background:var(--amber);border-radius:8px;padding:11px 21px}
+.cta:hover{color:#000;background:#ffca86}
+.scale{height:16px;background:linear-gradient(var(--amber),var(--amber)) center / 3px 100% no-repeat,repeating-linear-gradient(90deg,#999 0 1px,transparent 1px 50px) center bottom / 100% 12px no-repeat,repeating-linear-gradient(90deg,#626262 0 1px,transparent 1px 10px) left bottom / 100% 6px no-repeat}
+section{padding:36px 0 0}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;font-weight:600;padding:16px 32px 16px 0;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;font-size:1.25rem;top:12px}
+details[open] summary::after{content:"−"}
+summary:hover{color:var(--amber)}
+details p,.policy p{max-width:68ch;padding-bottom:18px}
+.policy h2{margin:22px 0 8px}
+.policy .hero{padding-bottom:14px}
+.contact{margin:42px 0 16px;padding:26px;background:#202022;border-left:3px solid var(--amber);border-radius:0 10px 10px 0}
+.contact p{margin:12px 0}
+footer{margin-top:36px;border-top:1px solid var(--line);border-bottom:none;color:var(--muted);padding-bottom:28px}
+@media(max-width:480px){:root{font-size:16px}nav{gap:4px 12px}.brand img{width:34px;height:34px}.contact{padding:20px}}
